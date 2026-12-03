@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
 @import url('./nav.css');
 @import url('./landing.css');
+@import url('./photos.css');
 
 html,
 body {
@@ -9,7 +10,7 @@ body {
     max-width: 100%;
     margin: 0;
     padding: 0;
-    overflow: clip;
+    overflow-x: clip;
 }
 
 body {
@@ -24,6 +25,14 @@ body {
     background-color: red;
 }
 
+.page {
+    display: none;
+}
+
+.page.active {
+    display: flex;
+}
+
 #landing {
     position: fixed;
     overflow: hidden;
@@ -31,10 +40,14 @@ body {
     z-index: 0;
 }
 
-.page {
-    display: none;
+#photos {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
-.page.active {
-    display: block;
+@media (max-width: 768px) {
+    #photos {
+        margin-top: 3rem;
+    }
 }
