@@ -12,14 +12,10 @@
 
 <body>
 
-
-
     <nav role="navigation" id="mainNavigation">
-
         <!-- Mobile navigation -->
         <div id="menuToggle">
             <input name="toggle" id="toggle" type="checkbox" />
-
             <label for="toggle" class="menu">
                 <span>Main Menu</span>
                 <svg width="50" height="50" viewBox="0 0 100 100">
@@ -30,11 +26,10 @@
                         d="M 20,70.999954 H 80.000231 C 80.000231,70.999954 94.498839,71.182648 94.532987,33.288669 94.543142,22.019327 90.966081,18.329754 85.259173,18.331003 79.552261,18.332249 75.000211,25.000058 75.000211,25.000058 L 25.000021,74.999942" />
                 </svg>
             </label>
-
             <ul id="menu">
-                <li><a href="#">HOME</a></li>
-                <li><a href="#">SETS</a></li>
-                <li><a href="#">PHOTOS</a></li>
+                <li><a href="/" data-link>HOME</a></li>
+                <li><a href="/sets/" data-link>SETS</a></li>
+                <li><a href="/photos/" data-link>PHOTOS</a></li>
                 <li>
                     <a href="https://www.instagram.com/umbral.bpm/" target="_blank" rel="noopener noreferrer"
                         aria-label="Instagram">
@@ -48,12 +43,11 @@
                 </li>
             </ul>
         </div>
-
         <!-- Desktop navigation -->
         <ul id="desktopMenu">
-            <li><a href="#">HOME</a></li>
-            <li><a href="#">SETS</a></li>
-            <li><a href="#">PHOTOS</a></li>
+            <li><a href="/" data-link>HOME</a></li>
+            <li><a href="/sets/" data-link>SETS</a></li>
+            <li><a href="/photos/" data-link>PHOTOS</a></li>
             <li>
                 <a href="https://www.instagram.com/umbral.bpm/" target="_blank" rel="noopener noreferrer"
                     aria-label="Instagram">
@@ -73,7 +67,7 @@
         </ul>
     </nav>
 
-    <section id="landing">
+    <section id="landing" class="page">
         <div class="center-box">
             <img src="assets/IMG_3730.JPG" alt="cool image">
         </div>
@@ -88,7 +82,13 @@
         </div>
     </section>
 
-    <section id="screen2" style="display: none;">
+    <section id="sets" class="page">
+        Set 1
+    </section>
+    <section id="photos" class="page">
+        Photo 1
+    </section>
+    <section id="about" class="page">
     </section>
 
     <script src="js/main.js"></script>
