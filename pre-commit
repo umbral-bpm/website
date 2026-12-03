@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euxo pipefail
+
+echo "Generating SPA routes..."
+
+bash build.sh
+
+# Staging files
+git add */index.html
+
+echo "SPA routes generated and staged"
