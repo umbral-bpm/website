@@ -24,8 +24,9 @@ cp pre-commit .git/hooks/pre-commit
 - [x] Change the navbar hamburger bg to a dark color.
 - [x] Fix instagram posts to be darkmode styled (not allowed by IG, solution
 would be to do a custom instagram with API, TBD in the future maybe).
-- [ ] Figure out how to show some preview on social media (like when you share
+- [x] Figure out how to show some preview on social media (like when you share
 the link on discord, telegram, whatsapp, instagram)
+    - Metadata added, hopefully it will work
 - [ ] Check if `sets` and `photos` page can look good with a BG image.
 - [ ] Ask for feedback and think about how to do the About page
     - My idea is to list every producer, DJ, photographer, etc that is involved
