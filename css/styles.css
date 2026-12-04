@@ -48,6 +48,7 @@ body {
 
 @media (max-width: 768px) {
     #photos {
-        margin-top: 3rem;
+        margin-top: 4rem;
+        margin-inline: 1rem;
     }
 }

@@ -15,3 +15,18 @@ Make sure to have the pre-commit enabled on your end by copying it to your
 ```sh
 cp pre-commit .git/hooks/pre-commit
 ```
+
+## TODO
+- [x] Fix flex/grid for instagram posts on photos on desktop
+- [x] Fix instagram posts to be darkmode styled (not allowed by IG, solution
+    would be to do a custom instagram with API, TBD in the future maybe).
+- [ ] Add DJ sets from DJs that has shared their sets
+- [ ] Ask for feedback and think about how to do the About page
+    - My idea is to list every producer, DJ, photographer, etc that is involved
+    and want to be listed, need to ask for permission from each, TBD after bday.
+- [ ] Check if `sets` and `photos` page can look good with a BG image.
+- [ ] Add black shadow on IG icon at the nav bar just like the page names
+- [ ] Make the navbar (and the hamburger) fixed at the top
+- [ ] Figure out how to show some preview on social media (like when you share
+the link on discord, telegram, whatsapp, instagram)
+- [ ] Change the navbar hamburger bg to a dark color.
