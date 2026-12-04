@@ -2,6 +2,7 @@
 @import url('./nav.css');
 @import url('./landing.css');
 @import url('./photos.css');
+@import url('./sets.css');
 
 html,
 body {
@@ -40,14 +41,17 @@ body {
     z-index: 0;
 }
 
-#photos {
+#photos,
+#sets {
     justify-content: center;
     align-items: center;
     flex-direction: column;
 }
 
 @media (max-width: 768px) {
-    #photos {
+
+    #photos,
+    #sets {
         margin-top: 4rem;
         margin-inline: 1rem;
     }

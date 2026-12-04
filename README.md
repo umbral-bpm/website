@@ -20,7 +20,7 @@ cp pre-commit .git/hooks/pre-commit
 - [x] Fix flex/grid for instagram posts on photos on desktop
 - [x] Fix instagram posts to be darkmode styled (not allowed by IG, solution
     would be to do a custom instagram with API, TBD in the future maybe).
-- [ ] Add DJ sets from DJs that has shared their sets
+- [x] Add DJ sets from DJs that has shared their sets
 - [ ] Ask for feedback and think about how to do the About page
     - My idea is to list every producer, DJ, photographer, etc that is involved
     and want to be listed, need to ask for permission from each, TBD after bday.
