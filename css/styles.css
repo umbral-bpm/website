@@ -43,6 +43,7 @@ body {
 
 #photos,
 #sets {
+    padding-top: 4rem;
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -52,7 +53,6 @@ body {
 
     #photos,
     #sets {
-        margin-top: 4rem;
         margin-inline: 1rem;
     }
 }
