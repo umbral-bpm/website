@@ -30,6 +30,10 @@ nav a svg {
     transition: color 0.3s ease;
 }
 
+#mainNavigation a svg {
+    filter: drop-shadow(1px 1px 3px rgba(0, 0, 0, 0.8));
+}
+
 #mainNavigation a:hover {
     color: lightgrey;
 }
@@ -149,11 +153,11 @@ nav a svg {
         padding: 100px 30px 30px;
 
         /* Glassmorphism effect */
-        background: rgba(255, 255, 255, 0.25);
+        background: rgba(33, 35, 40, 0.25);
         backdrop-filter: blur(3px);
         -webkit-backdrop-filter: blur(15px);
 
-        border: 1px solid rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(12, 16, 20, 0.2);
         border-radius: 0 0 0 15px;
 
         list-style: none;

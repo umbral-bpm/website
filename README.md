@@ -25,8 +25,8 @@ cp pre-commit .git/hooks/pre-commit
     - My idea is to list every producer, DJ, photographer, etc that is involved
     and want to be listed, need to ask for permission from each, TBD after bday.
 - [ ] Check if `sets` and `photos` page can look good with a BG image.
-- [ ] Add black shadow on IG icon at the nav bar just like the page names
+- [x] Add black shadow on IG icon at the nav bar just like the page names
 - [ ] Make the navbar (and the hamburger) fixed at the top
 - [ ] Figure out how to show some preview on social media (like when you share
 the link on discord, telegram, whatsapp, instagram)
-- [ ] Change the navbar hamburger bg to a dark color.
+- [x] Change the navbar hamburger bg to a dark color.
