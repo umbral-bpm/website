@@ -15,6 +15,17 @@ function render() {
 
 // Intercept navigation
 document.addEventListener("click", event => {
+    const toggle = document.querySelector("#toggle");
+    const menuToggle = document.querySelector("#menuToggle");
+
+    // Close mobile menu when clicking outside navigation
+    if (
+        toggle.checked &&
+        !menuToggle.contains(event.target)
+    ) {
+        toggle.checked = false;
+    }
+
     const link = event.target.closest("a[data-link]");
 
     if (!link) return;
