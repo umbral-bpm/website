@@ -1,5 +1,11 @@
 # Website for Umbra-L
 
+Casa Techno Music Unity.
+
+We are a group that produce techno parties. Based in Spain.
+
+## LICENSE
+
 The source code is source available but NOT OPEN SOURCE.
 Under the PolyForm Strict License 1.0.0.
 
@@ -27,7 +33,6 @@ would be to do a custom instagram with API, TBD in the future maybe).
 - [x] Figure out how to show some preview on social media (like when you share
 the link on discord, telegram, whatsapp, instagram)
     - Metadata added, hopefully it will work
-- [ ] Check if `sets` and `photos` page can look good with a BG image.
 - [ ] Ask for feedback and think about how to do the About page
     - My idea is to list every producer, DJ, photographer, etc that is involved
     and want to be listed, need to ask for permission from each, TBD after bday.
