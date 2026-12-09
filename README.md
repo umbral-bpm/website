@@ -22,6 +22,16 @@ Make sure to have the pre-commit enabled on your end by copying it to your
 cp pre-commit .git/hooks/pre-commit
 ```
 
+Although the site is a static page, the javascript code of it makes it an SPA.
+For that to work you need to be accessing the files under HTTP and not under
+`file:` (by opening it directly in your browser).
+
+You can use whatever local server you want to serve the files via HTTP. I use
+python because it's a one-liner that don't require any dependencies.
+```sh
+python3 -m http.server 8080 --bind 0.0.0.0
+```
+
 ## TODO
 - [x] Fix flex/grid for instagram posts on photos on desktop
 - [x] Add DJ sets from DJs that has shared their sets
